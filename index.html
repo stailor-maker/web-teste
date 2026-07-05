@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+</head>
+
+<body>
+    <header>
+        <h1>Mundo Tech</h1>
+        <p>Um site para falar de tecnologias</p>
+        <style>
+            header {
+                background-color: black;
+                color: antiquewhite;
+                text-align: center;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 16px;
+                border: 5px solid #620606;
+                border-radius: 20px;
+            }
+
+            main {
+                background-color: antiquewhite;
+                color: black;
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 16px;
+                margin-top: 20px;
+                margin-bottom: 20px;
+                border-radius: 20px;
+                text-align: center;
+            }
+
+            img {
+                width: 70px;
+                height: 70px;
+            }
+            .img1{
+                padding-top: 20px;
+            }
+        </style>
+    </header>
+    <main>
+        <article>
+            <img src="img-blog.png" alt="Ícone quadrado de tecnologia 
+        em estilo minimalista com fundo totalmente preto. 
+        No centro, elementos lineares e brilhantes na cor 
+        antiquewhite (bege claro) formam um circuito circular 
+        complexo que envolve a letra " T" estilizada. O design inclui microchips, conexões de placa de circuito, linhas
+                de código binário, uma silhueta de prédios digitais, um símbolo de rede Wi-Fi e um ícone de cérebro
+                artificial, representando inteligência artificial e conectividade.">
+            <h2>Meu primeiro post</h2>
+            <p> Por: Tailor Galinski Da Silva</p>
+            <p>Sejam bem-vindos ao Mundo Tech</p>
+            <button> 🌏 <span> 0 </span> </button>
+            <button> 🍃 <span> 0 </span> </button>
+        </article>
+        <article>
+            <img src="img-blog.png" alt="Ícone quadrado de tecnologia 
+        em estilo minimalista com fundo totalmente preto. 
+        No centro, elementos lineares e brilhantes na cor 
+        antiquewhite (bege claro) formam um circuito circular 
+        complexo que envolve a letra " T" estilizada. O design inclui microchips, conexões de placa de circuito, linhas
+                de código binário, uma silhueta de prédios digitais, um símbolo de rede Wi-Fi e um ícone de cérebro
+                artificial, representando inteligência artificial e conectividade." class="img1">
+            <h2>Meu segundo post</h2>
+            <p> Por: Tailor Galinski Da Silva</p>
+            <p>Vamos falar sobre tecnologia!</p>
+            <button> 🌏 <span> 0 </span> </button>
+            <button> 🍃 <span> 0 </span> </button>
+        </article>
+    </main>
+</body>
+<script>
+    const botoes = document.querySelectorAll("button");
+
+    botoes.forEach(function (botao) {
+        let curtiu = false;
+        botao.addEventListener("click", botaoClicado);
+        function botaoClicado() {
+            console.log("Fui clicado");
+            let texto = botao.querySelector("Span");
+            if (curtiu === false){
+                texto.textContent++;
+                curtiu = true;
+            } else{
+                texto.textContent--;
+                curtiu = false;
+            }
+            
+        }
+    })
+</script>
+
+</html>
